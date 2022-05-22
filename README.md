@@ -1,6 +1,6 @@
 # env-bulletjournalarrow package
 
-Creates a colorized equation box environment
+Creates a colorized enumerate box environment
 
 ![Screenshot](screenshot.png)
 
