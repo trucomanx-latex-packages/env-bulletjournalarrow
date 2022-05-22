@@ -8,7 +8,7 @@
 
 \RequirePackage[most]{tcolorbox}
 \RequirePackage{xcolor}
-\newcounter{TcbItemizeFancyCount}
+\newcounter{EnvBulletJournalArrowCount}
 \usetikzlibrary{shapes.geometric}
 
 
@@ -123,7 +123,7 @@
 
 
 \newenvironment{bulletjournalarrow}[1][\EnvBulletJournalArrowItemBackColor]{%
-\setcounter{TcbItemizeFancyCount}{0}
+\setcounter{EnvBulletJournalArrowCount}{0}
 \begin{tcbitemize}[%
     raster columns=1,    
     nofloat,
@@ -172,7 +172,7 @@
             text=\EnvBulletJournalArrowItemFontColor,
             font=\EnvBulletJournalArrowItemFont%\itshape\bfseries
         ] at (X) 
-        {\refstepcounter{TcbItemizeFancyCount}\normalsize\arabic{TcbItemizeFancyCount}};
+        {\refstepcounter{EnvBulletJournalArrowCount}\normalsize\arabic{EnvBulletJournalArrowCount}};
         %
     }
 ]%
